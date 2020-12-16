@@ -1,4 +1,3 @@
-# The .env file
 The **.env** file is the base for a easy configuration on the deployment. Every customizable option in the deployment will be setted here.
 
 ***
