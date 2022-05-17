@@ -13,10 +13,6 @@ These are the current variables and his explanation:
 | **TV_DIR** | The directory on the system where the TV Shows are saved |
 | **MUSIC_DIR** | The directory on the system where the Music are saved |
 | **DOWNLOAD_DIR** | The directory on the system where the torrent downloads are saved |
-| **RADARR_CONFIG_DIR** | The directory on the system where the Radarr configuration is saved |
-| **SONARR_CONFIG_DIR** | The directory on the system where the Sonarr configuration is saved |
-| **LIDARR_CONFIG_DIR** | The directory on the system where the Lidarr configuration is saved |
-| **JACKETT_CONFIG_DIR** | The directory on the system where the Jackett configuration is saved |
-| **DELUGE_CONFIG_DIR** | The directory on the system where the Deluge configuration is saved |
-| **OMBI_CONFIG_DIR** | The directory on the system where the Ombi configuration is saved |
-| **PLEX_CONFIG_DIR** | The directory on the system where the config is saved |
+| **CONFIG_DIR** | The directory on the system where the configuration is saved |
+| **SMBUSER** | User of the SAMBA service |
+| **SMBPASSWORD** | Password of the SAMBA service required for access Movies, TV and Music dirs |
